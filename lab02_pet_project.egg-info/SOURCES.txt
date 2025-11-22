@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+lab02_pet_project.egg-info/PKG-INFO
+lab02_pet_project.egg-info/SOURCES.txt
+lab02_pet_project.egg-info/dependency_links.txt
+lab02_pet_project.egg-info/entry_points.txt
+lab02_pet_project.egg-info/requires.txt
+lab02_pet_project.egg-info/top_level.txt
+src/__init__.py
+src/main.py
+tests/test_add_transaction.py
+tests/test_list_use_cases.py
+tests/test_remove.py
+tests/test_sqlite_category.py
+tests/test_tag.py
